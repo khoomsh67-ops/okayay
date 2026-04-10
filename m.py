@@ -7,10 +7,10 @@ import datetime
 import os
 
 # insert your Telegram bot token here
-bot = telebot.TeleBot('8638182227:AAHIQ7DICUfRlnnp2C3ILmc1sPly0t3ZnM8')
+bot = telebot.TeleBot('8783010004:AAEFN_Pi33g3fbBmKwtV5oIaOUKcUC2GCiM')
 
 # Admin user IDs
-admin_id = ["1248241739"]
+admin_id = ["8559974035"]
 
 # File to store allowed user IDs
 USER_FILE = "users.txt"
@@ -49,7 +49,7 @@ allowed_user_ids = read_users()
 
 # Function to log command to the file
 def log_command(user_id, target, port, time):
-    admin_id = ["1248241739"]
+    admin_id = ["8559974035"]
     user_info = bot.get_chat(user_id)
     if user_info.username:
         username = "@" + user_info.username
